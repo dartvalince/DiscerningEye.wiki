@@ -1,5 +1,3 @@
-## Adjusting Application Settings
-
 From within the application window, the various settings for the application can be found on the right side of the window. Below, you can find a description of what each setting does and how it affects your use of the application.
 
 
