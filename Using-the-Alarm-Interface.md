@@ -1,5 +1,3 @@
-## Using the Alarm Interface
-
 This is the alarm interface
 
 ![](http://i.imgur.com/Bx1Vzz9.png)
