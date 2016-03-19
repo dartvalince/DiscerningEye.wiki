@@ -6,10 +6,9 @@ Despite some people in FFXIV [who would rather mock me](http://i.imgur.com/AfwDr
 
 ## Table Of Contents
 
-1. Application Interface Overview
-2. [Adjusting Application Settings](https://github.com/dartvalince/DiscerningEye/wiki/Adjusting-Application-Settings)
-3. [Using the Alarm Interface](https://github.com/dartvalince/DiscerningEye/wiki/Using-the-Alarm-Interface)
-4. [Gathering Dictionary](https://github.com/dartvalince/DiscerningEye/wiki/Gathering-Dictionary)
+1. [Adjusting Application Settings](https://github.com/dartvalince/DiscerningEye/wiki/Adjusting-Application-Settings)
+2. [Using the Alarm Interface](https://github.com/dartvalince/DiscerningEye/wiki/Using-the-Alarm-Interface)
+3. [Gathering Dictionary](https://github.com/dartvalince/DiscerningEye/wiki/Gathering-Dictionary)
 
 
 
